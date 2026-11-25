@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Ayla Basha, full stack software engineer and front-end designer">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/></pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <linearGradient id="txt" x1="0" x2="1"><stop offset="0" stop-color="#7B63FF"/><stop offset=".55" stop-color="#FF7AB8"/><stop offset="1" stop-color="#FF5E57"/></linearGradient>
+    <clipPath id="card"><rect width="1280" height="340" rx="28"/></clipPath>
+    <style>
+      .b1{animation:d1 14s ease-in-out infinite alternate}.b2{animation:d2 17s ease-in-out infinite alternate}.b3{animation:d3 12s ease-in-out infinite alternate}
+      @keyframes d1{to{transform:translate(-90px,40px)}} @keyframes d2{to{transform:translate(70px,-30px)}} @keyframes d3{to{transform:translate(-40px,-50px)}}
+      @media (prefers-reduced-motion: reduce){.b1,.b2,.b3{animation:none}}
+      text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1280" height="340" fill="#0E0D14"/>
+    <rect width="1280" height="340" fill="url(#grid)"/>
+    <g filter="url(#blur)" opacity=".85">
+      <circle class="b1" cx="1010" cy="70" r="150" fill="#FFB3D1"/>
+      <circle class="b2" cx="1150" cy="190" r="140" fill="#4B2BFF"/>
+      <circle class="b3" cx="900" cy="270" r="120" fill="#FF5E57"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="1277" height="337" rx="27" fill="none" stroke="#F4F1EA" stroke-width="3"/>
+  <text x="64" y="92" font-size="20" font-weight="600" letter-spacing="3" fill="#A9A6B6">👋  HI, I'M</text>
+  <text x="62" y="178" font-size="84" font-weight="800" letter-spacing="-3" fill="#F4F1EA">Ayla Basha</text>
+  <text x="64" y="232" font-size="30" font-weight="700" fill="url(#txt)">Full stack engineer · Front-end designer</text>
+  <g font-size="17" font-weight="700">
+    <rect x="64" y="262" width="150" height="40" rx="20" fill="#1A1824" stroke="#F4F1EA" stroke-width="2"/><text x="139" y="288" text-anchor="middle" fill="#F4F1EA">📍 San Diego</text>
+    <rect x="226" y="262" width="186" height="40" rx="20" fill="#D8F55B" stroke="#F4F1EA" stroke-width="2"/><text x="319" y="288" text-anchor="middle" fill="#111">✅ Open to work</text>
+    <rect x="424" y="262" width="236" height="40" rx="20" fill="#1A1824" stroke="#F4F1EA" stroke-width="2"/><text x="542" y="288" text-anchor="middle" fill="#F4F1EA">🎨 Design → 💻 Code</text>
+  </g>
+</svg>
