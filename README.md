@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+  <source media="(max-width: 767px)" srcset="assets/banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" width="100%" alt="Hi, I'm Ayla Basha. Full stack engineer and front-end designer in San Diego, open to work.">
 </picture>
@@ -26,40 +28,51 @@
 
 ## 🚀 Featured work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://malachite-demo-sigma.vercel.app"><img src="https://raw.githubusercontent.com/spacegray/-Malachite-Restaurant/main/docs/screenshots/hero-desktop.jpg" alt="Malachite home page: a gold-tiled dining room by firelight with a Tonight card"></a>
-      <h3>🍸 Malachite</h3>
-      <p>A restaurant and cocktail lounge website with an interactive photo menu, four-step reservations with calendar export, a host stand dashboard and a built-in brand kit with three themes.</p>
-      <p><img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white" alt="Astro"> <img src="https://img.shields.io/badge/Tailwind-38BDF8?logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></p>
-      <a href="https://malachite-demo-sigma.vercel.app">Live site</a> · <a href="https://github.com/spacegray/-Malachite-Restaurant">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://daypad.vercel.app"><img src="https://raw.githubusercontent.com/spacegray/RN-To-Do-List/main/public/og.png" alt="Daypad: tasks, a calculator with a tape, and notes, shown on three phone screens"></a>
-      <h3>✅ Daypad</h3>
-      <p>Tasks, a calculator with a running tape and notes with reminders. Natural language quick add, save a calculation to a note, light and dark themes and a guided tour.</p>
-      <p><img src="https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white" alt="Expo"> <img src="https://img.shields.io/badge/Zustand-443E38" alt="Zustand"> <img src="https://img.shields.io/badge/Reanimated-7B63FF" alt="Reanimated"></p>
-      <a href="https://daypad.vercel.app">Live app</a> · <a href="https://github.com/spacegray/RN-To-Do-List">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://neurotype-reader.urbansafariwear.chatgpt.site/"><img src="https://raw.githubusercontent.com/spacegray/Neuro-Reader/main/docs/mockups/reader-workspace.svg" alt="Neurotype Reader: the same passage in the original and focus views"></a>
-      <h3>📖 Neurotype Reader</h3>
-      <p>A focus reading app that bolds the start of each word, with a side-by-side compare view, article import, in-browser summaries and focus audio playlists.</p>
-      <p><img src="https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB" alt="React 19"> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/Drizzle-C5F74F?logo=drizzle&logoColor=black" alt="Drizzle ORM"></p>
-      <a href="https://neurotype-reader.urbansafariwear.chatgpt.site/">Live app</a> · <a href="https://github.com/spacegray/Neuro-Reader">Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/spacegray/Goodfind"><img src="https://raw.githubusercontent.com/spacegray/Goodfind/main/docs/screenshots/home-desktop.jpg" alt="Goodfind landing page"></a>
-      <h3>🛍️ Goodfind</h3>
-      <p>A shopping discovery app for comparing finds across retailers, building shopping lists, organizing favorites into collections and putting together outfits.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite"></p>
-      <a href="https://github.com/spacegray/Goodfind">Code</a>
-    </td>
-  </tr>
-</table>
+### 🍸 Malachite
+
+<a href="https://malachite-demo-sigma.vercel.app"><img src="assets/malachite-feature.jpg" width="100%" alt="Malachite’s restaurant site on desktop and mobile, with its menu and reservation flow"></a>
+
+A restaurant and cocktail lounge website with an interactive photo menu, four-step reservations with calendar export, a host stand dashboard and a built-in brand kit with three themes.
+
+<p><img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white" alt="Astro"> <img src="https://img.shields.io/badge/Tailwind-38BDF8?logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></p>
+
+<a href="https://malachite-demo-sigma.vercel.app">Live site</a> · <a href="https://github.com/spacegray/-Malachite-Restaurant">Code</a>
+
+---
+
+### ✅ Daypad
+
+<a href="https://daypad.vercel.app"><img src="https://raw.githubusercontent.com/spacegray/RN-To-Do-List/main/public/og.png" width="100%" alt="Daypad: tasks, a calculator with a tape, and notes, shown on three phone screens"></a>
+
+Tasks, a calculator with a running tape and notes with reminders. Natural language quick add, save a calculation to a note, light and dark themes and a guided tour.
+
+<p><img src="https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white" alt="Expo"> <img src="https://img.shields.io/badge/Zustand-443E38" alt="Zustand"> <img src="https://img.shields.io/badge/Reanimated-7B63FF" alt="Reanimated"></p>
+
+<a href="https://daypad.vercel.app">Live app</a> · <a href="https://github.com/spacegray/RN-To-Do-List">Code</a>
+
+---
+
+### 📖 Neurotype Reader
+
+<a href="https://neurotype-reader.urbansafariwear.chatgpt.site/"><img src="assets/neurotype-reader-feature.jpg" width="100%" alt="Neurotype Reader’s Flow State homepage on desktop and its reading workspace on mobile"></a>
+
+A focus reading app that bolds the start of each word, with a side-by-side compare view, article import, in-browser summaries and focus audio playlists.
+
+<p><img src="https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB" alt="React 19"> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/Drizzle-C5F74F?logo=drizzle&logoColor=black" alt="Drizzle ORM"></p>
+
+<a href="https://neurotype-reader.urbansafariwear.chatgpt.site/">Live app</a> · <a href="https://github.com/spacegray/Neuro-Reader">Code</a>
+
+---
+
+### 🛍️ Goodfind
+
+<a href="https://goodfind-shopping-studio.urbansafariwear.chatgpt.site/"><img src="assets/goodfind-feature.jpg" width="100%" alt="Goodfind’s shopping studio on a laptop, tablet and phone"></a>
+
+A shopping discovery app for comparing finds across retailers, building shopping lists, organizing favorites into collections and putting together outfits.
+
+<p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/Cloudflare_D1-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare D1"></p>
+
+<a href="https://goodfind-shopping-studio.urbansafariwear.chatgpt.site/">Live app</a> · <a href="https://github.com/spacegray/Goodfind/tree/sites-v25">Code</a>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -86,9 +99,9 @@ Brand identity · UI and UX design · Art direction · Accessibility · Responsi
 
 ## 🤝 Open to
 
-| 💼 Full-time roles | 🧾 Freelance and contract | 👩‍💻 Collaborating |
-|---|---|---|
-| Front-end or full stack engineering | Websites for restaurants, hospitality, music and entertainment, and local businesses | Product ideas with developers and designers |
+- 💼 **Full-time roles:** Front-end or full stack engineering
+- 🧾 **Freelance and contract:** Websites for restaurants, hospitality, music and entertainment, and local businesses
+- 👩‍💻 **Collaborating:** Product ideas with developers and designers
 
 <p align="center">
   <b>The best way to reach me is a message on LinkedIn.</b><br><br>
