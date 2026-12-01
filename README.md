@@ -6,10 +6,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aylabasha/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="https://malachite-demo-sigma.vercel.app"><img src="https://img.shields.io/badge/Malachite-Live_site-1E7A5E?style=for-the-badge&logo=vercel&logoColor=white" alt="Malachite live site"></a>
-  <a href="https://daypad.vercel.app"><img src="https://img.shields.io/badge/Daypad-Live_app-4B2BFF?style=for-the-badge&logo=expo&logoColor=white" alt="Daypad live app"></a>
-  <a href="https://neurotype-reader.urbansafariwear.chatgpt.site/"><img src="https://img.shields.io/badge/Neurotype_Reader-Live_app-FF5E57?style=for-the-badge&logo=react&logoColor=white" alt="Neurotype Reader live app"></a>
+  <a href="https://www.linkedin.com/in/aylabasha/"><img src="assets/link-linkedin.svg" width="132" alt="Connect on LinkedIn"></a> <a href="https://malachite-demo-sigma.vercel.app"><img src="assets/link-malachite.svg" width="132" alt="Visit the Malachite live site"></a><br>
+  <a href="https://daypad.vercel.app"><img src="assets/link-daypad.svg" width="132" alt="Open the Daypad live app"></a> <a href="https://neurotype-reader.urbansafariwear.chatgpt.site/"><img src="assets/link-neurotype.svg" width="132" alt="Open the Neurotype Reader live app"></a>
 </p>
 
 <p align="center"><b>I design and build fast, accessible websites and web apps, from brand and UI to production code.</b></p>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="96" viewBox="0 0 264 96" role="img" aria-labelledby="title">
+  <title id="title">Open the Neurotype Reader live app</title>
+  <rect x="1" y="4" width="262" height="88" rx="19" fill="#211C2C" stroke="#FFB2C3" stroke-width="2"/>
+  <rect x="15" y="27" width="42" height="42" rx="10" fill="#FFB2C3"/>
+  <g transform="translate(16 28)" fill="none" stroke="#211C2C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v18m0-18c-4-3-8-4-13-3v18c5-1 9 0 13 3 4-3 8-4 13-3V9c-5-1-9 0-13 3Z"/></g>
+  <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+    <text x="69" y="44" fill="#FFFFFF" font-weight="750" font-size="25">Neurotype</text>
+    <text x="70" y="66" fill="#FFB2C3" font-size="15.5" font-weight="700" letter-spacing="1.4">OPEN READER</text>
+  </g>
+  <path d="M221 53l15-15m-11 0h11v11" fill="none" stroke="#FFB2C3" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
