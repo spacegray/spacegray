@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aylabasha/"><img src="assets/link-linkedin.svg" width="132" alt="Connect on LinkedIn"></a> <a href="https://malachite-demo-sigma.vercel.app"><img src="assets/link-malachite.svg" width="132" alt="Visit the Malachite live site"></a><br>
-  <a href="https://daypad.vercel.app"><img src="assets/link-daypad.svg" width="132" alt="Open the Daypad live app"></a> <a href="https://neurotype-reader.urbansafariwear.chatgpt.site/"><img src="assets/link-neurotype.svg" width="132" alt="Open the Neurotype Reader live app"></a>
+  <a href="https://daypad.vercel.app"><img src="assets/link-daypad.svg" width="132" alt="Open the Daypad live app"></a> <a href="https://neurotypereader.com/"><img src="assets/link-neurotype.svg" width="132" alt="Open the Neurotype Reader live app"></a>
 </p>
 
 <p align="center"><b>I design and build fast, accessible websites and web apps, from brand and UI to production code.</b></p>
@@ -52,25 +52,25 @@ Tasks, a calculator with a running tape and notes with reminders. Natural langua
 
 ### 📖 Neurotype Reader
 
-<a href="https://neurotype-reader.urbansafariwear.chatgpt.site/"><img src="assets/neurotype-reader-feature.jpg" width="100%" alt="Neurotype Reader’s Flow State homepage on desktop and its reading workspace on mobile"></a>
+<a href="https://neurotypereader.com/"><img src="assets/neurotype-reader-feature.jpg" width="100%" alt="Neurotype Reader’s Flow State homepage on desktop and its reading workspace on mobile"></a>
 
 A focus reading app that bolds the start of each word, with a side-by-side compare view, article import, in-browser summaries and focus audio playlists.
 
 <p><img src="https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB" alt="React 19"> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/Drizzle-C5F74F?logo=drizzle&logoColor=black" alt="Drizzle ORM"></p>
 
-<a href="https://neurotype-reader.urbansafariwear.chatgpt.site/">Live app</a> · <a href="https://github.com/spacegray/Neuro-Reader">Code</a>
+<a href="https://neurotypereader.com/">Live app</a> · <a href="https://github.com/spacegray/Neuro-Reader">Code</a>
 
 ---
 
 ### 🛍️ Goodfind
 
-<a href="https://goodfind-shopping-studio.urbansafariwear.chatgpt.site/"><img src="assets/goodfind-feature.jpg" width="100%" alt="Goodfind’s shopping studio on a laptop, tablet and phone"></a>
+<a href="https://goodfindshopping.com/"><img src="assets/goodfind-feature.jpg" width="100%" alt="Goodfind’s shopping studio on a laptop, tablet and phone"></a>
 
 A shopping discovery app for comparing finds across retailers, building shopping lists, organizing favorites into collections and putting together outfits.
 
 <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers"> <img src="https://img.shields.io/badge/Cloudflare_D1-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare D1"></p>
 
-<a href="https://goodfind-shopping-studio.urbansafariwear.chatgpt.site/">Live app</a> · <a href="https://github.com/spacegray/Goodfind/tree/sites-v25">Code</a>
+<a href="https://goodfindshopping.com/">Live app</a> · <a href="https://github.com/spacegray/Goodfind/tree/sites-v25">Code</a>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
