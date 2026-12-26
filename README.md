@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aylabasha/"><img src="assets/link-linkedin.svg" width="132" alt="Connect on LinkedIn"></a> <a href="https://malachite-demo-sigma.vercel.app"><img src="assets/link-malachite.svg" width="132" alt="Visit the Malachite live site"></a><br>
-  <a href="https://daypad.vercel.app"><img src="assets/link-daypad.svg" width="132" alt="Open the Daypad live app"></a> <a href="https://neurotypereader.com/"><img src="assets/link-neurotype.svg" width="132" alt="Open the Neurotype Reader live app"></a>
+  <a href="https://planandfigure.com/"><img src="assets/link-plan-and-figure.svg" width="132" alt="Open the Plan &amp; Figure live app"></a> <a href="https://neurotypereader.com/"><img src="assets/link-neurotype.svg" width="132" alt="Open the Neurotype Reader live app"></a>
 </p>
 
 <p align="center"><b>I design and build fast, accessible websites and web apps, from brand and UI to production code.</b></p>
@@ -38,15 +38,15 @@ A restaurant and cocktail lounge website with an interactive photo menu, four-st
 
 ---
 
-### ✅ Daypad
+### ✅ Plan & Figure
 
-<a href="https://daypad.vercel.app"><img src="https://raw.githubusercontent.com/spacegray/RN-To-Do-List/main/public/og.png" width="100%" alt="Daypad: tasks, a calculator with a tape, and notes, shown on three phone screens"></a>
+<a href="https://planandfigure.com/"><img src="assets/plan-and-figure-feature.jpg" width="100%" alt="Plan &amp; Figure’s landing page on a laptop, surrounded by a checklist, sticky notes and a pen"></a>
 
-Tasks, a calculator with a running tape and notes with reminders. Natural language quick add, save a calculation to a note, light and dark themes and a guided tour.
+Tasks, a calculator with a running tape and notes with reminders, on iOS, Android and the web. Type a task the way you’d say it, save a calculation to a note, and sign in to sync.
 
 <p><img src="https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB" alt="React Native"> <img src="https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white" alt="Expo"> <img src="https://img.shields.io/badge/Zustand-443E38" alt="Zustand"> <img src="https://img.shields.io/badge/Reanimated-7B63FF" alt="Reanimated"></p>
 
-<a href="https://daypad.vercel.app">Live app</a> · <a href="https://github.com/spacegray/RN-To-Do-List">Code</a>
+<a href="https://planandfigure.com/">Live app</a> · <a href="https://github.com/spacegray/RN-To-Do-List">Code</a>
 
 ---
 
